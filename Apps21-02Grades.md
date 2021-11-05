@@ -88,7 +88,7 @@ The text file should be stored in the repository, and a link to that file added 
 <em>To be added by the student</em>
 
 ![Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/blob/master/app212-grades/tests/test1.PNG)     
-![Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/blob/master/app212-grades/tests/test1.txt)
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/blob/master/app212-grades/tests/test1.txt)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
