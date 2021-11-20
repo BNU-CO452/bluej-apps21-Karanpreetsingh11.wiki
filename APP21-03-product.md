@@ -68,7 +68,7 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/c911333ebccdfb50bff04459956338e555edb352)
-!(https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/1d5821d2a1e9e81b1bb7f15afc637a5286a1945c)
+!(https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/98a530ca32df34362df19f9de39bddaa8c34466c)
 [A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/a81303cd7d85907c18c353587b5af397e30faf6d)        
 
 ## Evaluation
