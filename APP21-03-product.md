@@ -69,7 +69,7 @@ Test stage 2 of your app by:-
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/c911333ebccdfb50bff04459956338e555edb352)
 !(https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/1d5821d2a1e9e81b1bb7f15afc637a5286a1945c)
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Karanpreetsingh11/commit/a81303cd7d85907c18c353587b5af397e30faf6d)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
